@@ -35,7 +35,7 @@ namespace BTE_MMLA
 		public override bool Valid(LocalTargetInfo target, bool throwMessages = false)
 		{
 			Pawn pawn = target.Pawn;
-			if (pawn == null)
+			if (pawn == null || pawn == parent.pawn)
 			{
 				return false;
 			}
